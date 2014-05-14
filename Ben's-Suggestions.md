@@ -4,8 +4,8 @@
 - [ ] Create an IRC Channel. [discuss](https://groups.google.com/forum/#!searchin/keystonejs/irc/keystonejs/3HEFdtXDZFw/eBJL32C2hUAJ)
 
 - [ ] Create a Google+ Community
-- [ ] Create a Google+ & YouTube Page
-- [ ] Host daily Google Hangouts on Air
+  - [ ] Create a Google+ & YouTube Page
+  - [ ] Host daily Google Hangouts on Air
 
 - [ ] Use the keystone github wiki more
   - [ ] Publish "how to contribute to keystone" guides on the github wiki
