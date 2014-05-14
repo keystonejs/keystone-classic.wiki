@@ -21,6 +21,7 @@
 
 - [ ] Move keystone to a keystone github organisation so more repos can start being made
   - [ ] Create a `designs` repo where any design resources can go, such as the keystone logo etc
+  - [ ] Create a private repo for security issues that trusted keystone members have access to, Gittip use this well
   - Will better empower the community to act on Keystone's behalf, as there is no longer hinderances of gaining permissions as they can be better utilised by the team permission management across multiple repos
 
 - [ ] Safely handle errors — [issue](https://github.com/JedWatson/keystone/issues/345)
