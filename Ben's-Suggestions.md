@@ -1,5 +1,7 @@
+
 - [ ] Add jshint configuration to `package.json` file, [sample config](http://bevry.me/learn/bevry-coding-standards#jshint-options)
   - [ ] Add code formatting configuration (via jshint) to `package.json` file
+  - [ ] Fix jshint issues, there are a few complaints here and there
 
 - [ ] Create an IRC Channel. [discuss](https://groups.google.com/forum/#!searchin/keystonejs/irc/keystonejs/3HEFdtXDZFw/eBJL32C2hUAJ)
 
