@@ -21,3 +21,14 @@ The process roughly works like so:
 1. The template is sent to the user
 1. The script is executed, adding interaction to the fields
 1. The form is submitted by the user, the script then concatenates the values of the filter inputs into `req.query.q`, not actually directly sending the input values to the client
+
+To add your own custom filters:
+
+- todo
+
+Todos:
+
+- Add guide for adding custom filters
+- Explain how the concatenation works
+- Explain how the filter bootstrap hacks work
+- Explain why inputs have names but aren't used
