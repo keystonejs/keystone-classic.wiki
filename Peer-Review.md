@@ -1,7 +1,7 @@
 ## Bevry's Review
 
-- [ ] Add jshint configuration to `package.json` file, [sample config](http://bevry.me/learn/bevry-coding-standards#jshint-options)
-  - [ ] Add code formatting configuration (via jshint) to `package.json` file
+- [ ] Add jshint configuration to `package.json` file, [discuss](https://github.com/JedWatson/keystone/issues/333)
+  - [ ] Add code formatting configuration (via jshint) to `package.json` or `.jshintrc` file
   - [ ] Fix jshint issues, there are a few complaints here and there
   - Ensures that code standards are followed and human errors (even if they are consistent human errors) are not caught
 
