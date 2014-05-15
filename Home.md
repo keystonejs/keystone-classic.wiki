@@ -1,1 +1,1 @@
-Welcome to the keystone wiki!
+Checkout the pages in the right sidebar.
