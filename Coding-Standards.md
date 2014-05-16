@@ -1,0 +1,6 @@
+- [editor config](https://github.com/JedWatson/keystone/blob/master/.editorconfig)
+- [jshint options](https://github.com/JedWatson/keystone/blob/master/.jshintrc)
+- uses twitter bootstrap, and a lot of class names
+- uses jquery and underscore
+- jade class names go last (except if a div, then they go first)
+  - this should probably be changed so they always go first
