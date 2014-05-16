@@ -4,3 +4,4 @@
 - uses jquery and underscore
 - jade class names go last (except if a div, then they go first)
   - this should probably be changed so they always go first
+- for what the above _does not cover_, it has been suggested to fallback to [airbnb's javascript styleguide](https://github.com/airbnb/javascript) however this has not been accepted yet
