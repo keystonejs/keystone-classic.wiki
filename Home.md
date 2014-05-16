@@ -1,1 +1,1 @@
-Checkout the pages in the right sidebar.
+Checkout the pages in the right sidebar `---------------------------------------------------->`
