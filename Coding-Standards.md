@@ -1,5 +1,15 @@
+Please see the editor and jshint settings for specific details:
+
 - [editor config](https://github.com/JedWatson/keystone/blob/master/.editorconfig)
 - [jshint options](https://github.com/JedWatson/keystone/blob/master/.jshintrc)
+
+## Testing and Documentation
+
+We are currently improving documentation and test coverage for Keystone, any help with this would be greatly appreciated.
+
+Any additions or changes to functionality that has been documented should be accompanied by updates to the docs; these can be found in `/docs/content/pages`. You can preview the http://keystonejs.com website locally by running `node docs` from within the `/docs` folder. Actual build and publishing of the website to the `gh-pages` branch is managed by @JedWatson.
+
+Before submitting a PR, please ensure the current test suite passes by running `gulp test`.
 
 ## Coding Standards
 
