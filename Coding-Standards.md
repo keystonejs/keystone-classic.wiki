@@ -39,7 +39,15 @@ Generally use single quotes. Double quotes may be used if it has a significantly
 
 Strings longer than 80 characters should be written across multiple lines using string concatenation, unless using longer strings has a significantly positive impact on code readability.
 
+### Closure References to `this`
+
+Use `.bind(this)` to avoid closure references to `this` when it makes code more readable (small blocks).
+
+When it's clearer to create a closure reference (e.g. larger blocks of code, or more than one level of binding required) use either `self` or a descriptive variable name (e.g. `field`) when `self` could be misinterpreted.
+
 ## Admin UI Front-end
+
+_We're currently rewriting the Front-end in React, which will introduce new standards, which will be documented when they stabilise. In the meantime, please do your best to follow the existing code!_
 
 When working in the front end of the Admin UI, it uses Bootstrap 3.x, jQuery and Underscore with Jade for templating.
 
