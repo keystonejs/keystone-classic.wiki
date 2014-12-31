@@ -1,3 +1,5 @@
+![KeystoneJS](http://keystonejs.com/images/logo.svg)
+===================================
 Welcome to the KeystoneJS Wiki.
 
 ## Changes
