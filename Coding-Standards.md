@@ -8,7 +8,7 @@ Any additions or changes to functionality that has been documented should be acc
 
 Before submitting a PR, please ensure the current test suite passes by running `gulp test`.
 
-[Back to top](#wiki-content)
+[Back to top](#start-of-content)
 
 ## Coding Standards
 
@@ -49,7 +49,7 @@ Use `.bind(this)` to avoid closure references to `this` when it makes code more 
 
 When it's clearer to create a closure reference (e.g. larger blocks of code, or more than one level of binding required) use either `self` or a descriptive variable name (e.g. `field`) when `self` could be misinterpreted.
 
-[Back to top](#wiki-content)
+[Back to top](#start-of-content)
 
 ## Admin UI Front-end
 
@@ -69,4 +69,4 @@ input(name='myinput').field
 div(data-id='div1').my-class
 ```
 
-[Back to top](#wiki-content)
+[Back to top](#start-of-content)
