@@ -1,3 +1,5 @@
+[**Home**](Home) > [**Knowledge Management**](Knowledge-Management) > **Editing Unregister a Mongoose Model**
+
 ##### How to fix 'cannot overwrite model once compiled error' error when testing Keystone
 
 When writing tests for Keystone developers often use Mongoose models. Mongoose caches registered models for performance purposes. This, however is not ideal given the possible (and likely) collision of model names throughout our test suite. So, if two test specs create Mongoose models using the same name, the second test to run will produce a `cannot overwrite model once compiled error` message.
