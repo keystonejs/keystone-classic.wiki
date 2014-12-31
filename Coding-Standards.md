@@ -1,7 +1,6 @@
-<a name="top" />
+<a id="top" />
 [**Home**](Home) > [**Knowledge Base**](Knowledge-Base) > **Coding Standards**
 
-<a name="testing" />
 ## Testing and Documentation
 
 We are currently improving documentation and test coverage for Keystone, any help with this would be greatly appreciated.
