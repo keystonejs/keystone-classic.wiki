@@ -2,17 +2,17 @@ Welcome to the KeystoneJS Wiki.
 
 ## Changes
 
-There are several changes you should be aware of when migrating from `0.2.x` to `0.3.x` - review the [Migration guide](https://github.com/keystonejs/keystone/wiki/0.2.x-to-0.3.x-Changes) for details.
+There are several changes you should be aware of when migrating from `0.2.x` to `0.3.x` - review the [[Migration guide|0.2.x-to-0.3.x-Changes]] for details.
 
 Detailed changes for each release are kept in the [Changelog](https://github.com/keystonejs/keystone/blob/master/HISTORY.md)
 
 ## Contributing
 
-Please review the [Coding Standards](https://github.com/keystonejs/keystone/wiki/Coding-Standards) before opening a PR.
+Please review the [[Coding Standards|oding-Standards]] before opening a PR.
 
 ## Roadmap
 
-See the [Roadmap page](https://github.com/keystonejs/keystone/wiki/Roadmap) for more details.
+See the [[Roadmap page|Roadmap]] for more details.
 
 ### 0.3.x
 * Migrate to Express 4
