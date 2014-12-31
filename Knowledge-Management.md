@@ -1,1 +1,1 @@
-1. [['cannot overwrite model once compiled error' error when testing Keystone|removing-test-model]]
+1. [['cannot overwrite model once compiled error' error when testing Keystone|Removing-Test-Models]]
