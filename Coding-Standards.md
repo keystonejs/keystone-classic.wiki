@@ -1,5 +1,7 @@
+<a name="top" />
 [**Home**](Home) > [**Knowledge Base**](Knowledge-Base) > **Coding Standards**
 
+<a name="testing" />
 ## Testing and Documentation
 
 We are currently improving documentation and test coverage for Keystone, any help with this would be greatly appreciated.
@@ -8,6 +10,9 @@ Any additions or changes to functionality that has been documented should be acc
 
 Before submitting a PR, please ensure the current test suite passes by running `gulp test`.
 
+[Back to top](#top)
+
+<a name="coding" />
 ## Coding Standards
 
 Please see the editor and jshint settings for specific details:
@@ -47,6 +52,9 @@ Use `.bind(this)` to avoid closure references to `this` when it makes code more 
 
 When it's clearer to create a closure reference (e.g. larger blocks of code, or more than one level of binding required) use either `self` or a descriptive variable name (e.g. `field`) when `self` could be misinterpreted.
 
+[Back to top](#top)
+
+<a name="admin" />
 ## Admin UI Front-end
 
 _We're currently rewriting the Front-end in React, which will introduce new standards, which will be documented when they stabilise. In the meantime, please do your best to follow the existing code!_
@@ -64,3 +72,5 @@ input(name='myinput').field
 .note Field Note
 div(data-id='div1').my-class
 ```
+
+[Back to top](#top)
