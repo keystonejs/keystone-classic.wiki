@@ -1,1 +1,1 @@
-1. [[How to fix 'cannot overwrite model once compiled error' error when testing Keystone|Removing-Test-Models]]
+1. [[How to fix 'cannot overwrite model once compiled error' error when testing Keystone|Unregister-a-Mongoose-Model]]
