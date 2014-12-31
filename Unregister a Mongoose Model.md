@@ -1,4 +1,4 @@
-[**Home**](Home) > [**Knowledge Management**](Knowledge-Management) > **Editing Unregister a Mongoose Model**
+[**Home**](Home) > [**Knowledge Base**](Knowledge-Base) > **Editing Unregister a Mongoose Model**
 
 ## How to fix 'cannot overwrite model once compiled error' error when testing Keystone
 
