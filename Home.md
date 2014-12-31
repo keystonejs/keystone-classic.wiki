@@ -8,7 +8,7 @@ Detailed changes for each release are kept in the [Changelog](https://github.com
 
 ## Contributing
 
-Please review the [[Coding Standards|oding-Standards]] before opening a PR.
+Please review the [[Coding Standards|Coding-Standards]] before opening a PR.
 
 ## Roadmap
 
