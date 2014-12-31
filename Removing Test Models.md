@@ -1,4 +1,4 @@
-#### How to fix 'cannot overwrite model once compiled error' error when testing Keystone
+##### How to fix 'cannot overwrite model once compiled error' error when testing Keystone
 
 ***
 
