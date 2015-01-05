@@ -1,5 +1,28 @@
 [**Home**](Home) > [**Knowledge Base**](Knowledge-Base) > **Adding keystone to existing Express app**
 
 ## How to add keystone to an existing Express app
+```
+var express = require('express'),
+    app = express(),
+    keystone = require('keystone'),
 
-under construction
+    serve = require('serve-static'),
+    favicon = require('serve-favicon'),
+    body = require('body-parser'),
+    cookieParse = require('cookie-parser');
+
+keystone.connect(app);
+
+app.set('port', process.env.PORT || 9000);
+app.set('view engine', 'jade');
+app.use(favicon(__dirname + '/public/images/favicon.ico'));
+app.use(cookieParse());
+app.use(body.urlencoded({ extended: true }));
+app.use(body.json());
+
+app.get('/', function(req, res, next) {
+  res.send('hello world');
+});
+
+app.listen(app.get('port'));
+```
