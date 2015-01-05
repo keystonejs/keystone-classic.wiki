@@ -26,3 +26,4 @@ app.get('/', function(req, res, next) {
 
 app.listen(app.get('port'));
 ```
+move all previous express route declarations into `routes/index.js` (?)
