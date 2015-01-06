@@ -1,6 +1,7 @@
 [**Home**](Home) > [**Knowledge Base**](Knowledge-Base) > **Adding keystone to existing Express app**
 
 ## How to add keystone to an existing Express app
+The first thing you must decide is if you'd like to handle routing in keystone or the express app.
 ```
 var express = require('express'),
     app = express(),
