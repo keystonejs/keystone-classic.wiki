@@ -3,4 +3,4 @@
 1. [[What coding standard should I use when contributing to KeystoneJS?|Coding-Standards]]
 1. [[How to Migrate from 0.2.x to 0.3.x|0.2.x-to-0.3.x-Changes]]
 1. [[How to fix 'cannot overwrite model once compiled error' error when testing Keystone|Unregister-a-Mongoose-Model]]
-1. [[How to add Keystone to an existing Express app]]
+1. [[How to Add Keystone to an Already Existing Express App]]
