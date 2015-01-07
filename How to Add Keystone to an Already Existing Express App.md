@@ -2,11 +2,16 @@
 
 ## How to add keystone to an existing Express app
 
+The idea here is to minimally add keystone to your app. This gives you an admin panel at '/keystone' and models(called lists in keystone). With this in place you can use keystone.list to access your data.
+
+
 ```
 var express = require('express'),
     app = express(),
     keystone = require('keystone'),
 
+    session = require('express-session'),
+    flash = require('connect-flash'),
     serve = require('serve-static'),
     favicon = require('serve-favicon'),
     body = require('body-parser'),
@@ -21,7 +26,8 @@ app.use(cookieParse());
 app.use(body.urlencoded({ extended: true }));
 app.use(body.json());
 
-//Session is required by keystone
+//Session and flash are required by keystone
+app.use(flash());
 app.use(session({
   secret: 'Keystone is the best!',
   resave: false,
@@ -50,6 +56,9 @@ keystone.mongoose.connect(keystone.get('mongo'));
 
 // Create a handler for DB connection errors
 keystone.mongoose.connect.on('error', handleDbErrorsFunc);
+
+// Serve your static assets
+app.use(serve('./public'));
 
 // This is where your normal routes and files are handled
 app.get('/', function(req, res, next) {
