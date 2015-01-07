@@ -4,7 +4,6 @@
 
 The idea here is to minimally add keystone to your app. This gives you an admin panel at '/keystone' and models(called lists in keystone). With this in place you can use keystone.list to access your data.
 
-
 ```
 var express = require('express'),
     app = express(),
@@ -31,7 +30,6 @@ app.use(session({
   resave: false,
   saveUninitialized: true
 }));
-
 
 //NOTE: the connect method is set to be deprecated in favor of keystone.set method
 keystone.connect(app);
@@ -65,3 +63,4 @@ app.get('/', function(req, res, next) {
 
 // Start your express server
 app.listen(app.get('port'));
+```
