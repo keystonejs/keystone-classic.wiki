@@ -17,8 +17,6 @@ var express = require('express'),
     body = require('body-parser'),
     cookieParse = require('cookie-parser');
 
-
-
 app.set('port', process.env.PORT || 9000);
 app.set('view engine', 'jade');
 app.use(favicon(__dirname + '/public/images/favicon.ico'));
