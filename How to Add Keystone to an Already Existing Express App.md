@@ -14,7 +14,8 @@ var express = require('express'),
     serve = require('serve-static'),
     favicon = require('serve-favicon'),
     body = require('body-parser'),
-    cookieParse = require('cookie-parser');
+    cookieParse = require('cookie-parser'),
+    multer = require('multer');
 
 app.set('port', process.env.PORT || 9000);
 app.set('view engine', 'jade');
@@ -22,6 +23,7 @@ app.use(favicon(__dirname + '/public/images/favicon.ico'));
 app.use(cookieParse());
 app.use(body.urlencoded({ extended: true }));
 app.use(body.json());
+app.use(multer());
 
 //Session and flash are required by keystone
 app.use(flash());
