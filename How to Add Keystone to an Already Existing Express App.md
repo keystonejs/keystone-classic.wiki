@@ -4,7 +4,7 @@
 
 The idea here is to minimally add keystone to your app. This gives you an admin panel at '/keystone' and models(called lists in keystone). With this in place you can use keystone.list to access your data.
 
-```
+```Javascript
 var express = require('express'),
     app = express(),
     keystone = require('keystone'),
