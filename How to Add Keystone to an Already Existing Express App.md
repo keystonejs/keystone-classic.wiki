@@ -33,9 +33,8 @@ app.use(session({
   saveUninitialized: true
 }));
 
-//NOTE: the connect method is set to be deprecated in favor of keystone.set method
-keystone.connect(app);
-
+keystone.app = app;
+keystone.mongoose = mongoose;
 keystone.init({
   'user model': 'User',
   'mongo': 'mongodb://myAwesomeMongoHost.com/keystone',
