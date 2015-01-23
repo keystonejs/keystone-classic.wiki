@@ -8,7 +8,6 @@ The idea here is to minimally add keystone to your app. This gives you an admin 
 var express = require('express'),
     app = express(),
     keystone = require('keystone'),
-
     session = require('express-session'),
     flash = require('connect-flash'),
     serve = require('serve-static'),
