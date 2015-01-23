@@ -14,6 +14,7 @@ var express = require('express'),
     serve = require('serve-static'),
     favicon = require('serve-favicon'),
     body = require('body-parser'),
+    mongoose = require('mongoose'),
     cookieParse = require('cookie-parser'),
     multer = require('multer');
 
