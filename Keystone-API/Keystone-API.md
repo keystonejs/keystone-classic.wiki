@@ -459,7 +459,7 @@ ___
 > *@param* **events** _{...Function|Object}_  - Function or Object of events  
 > _@return_ **callback events** 
 
-Get a Keystone option/value pair.
+Start the Keystone server.  You can work with the events in the example.
 
 ```javascript
 keystone.start({
