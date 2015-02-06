@@ -29,7 +29,7 @@ You must call `.init()` or `.connect(mongoose)` in order to make use of the libr
 * [Constructors](#contructor-reference)
     * [Email](#email)
     * [List](#list)
-    * [Views](#views)
+    * [Views](#view)
 
 
 
