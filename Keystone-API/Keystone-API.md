@@ -434,7 +434,7 @@ Adds bindings for the keystone routes
 
 ```javascript
 var app = express();
-app.use(...); // middlewareroutes, routes, etc. should come before keystone is initialised
+app.use(...); // middlewareroutes, routes, etc. should come before keystone is mounted / started
 keystone.routes(app);
 ```
 ___
