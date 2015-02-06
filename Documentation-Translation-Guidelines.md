@@ -22,5 +22,5 @@ In order to keep the process open and available to any who wishes to contribute 
 
 **How should the documentation issue be managed?**  
 1. If you would like to accept the task of creating a translation or are thinking about doing so make a comment on the issue.  The comment can be as simple as 'considering' or 'in progress'.  If you claim a translation you can be assigned to the issue.  
-2. Once a PR has been accepted and merged the TAG specific to the languages involved should be removed. 
+2. Once a PR has been accepted and merged the TAG specific to the languages involved should be removed.
 3. Once all language TAGS have been removed the issue should be closed.  
