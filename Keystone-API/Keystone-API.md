@@ -361,7 +361,7 @@ You can use `.mount()` for custom Express setups.  **mountPath** is an optional 
 var app = express(),
     keystone = require('keystone'),
     server,
-    EventEmitter = require("events").EventEmitter;
+    theEvents = require("events").EventEmitter;
     
 ...
 set up your Express app and Keystone
