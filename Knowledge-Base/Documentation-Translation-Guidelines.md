@@ -17,7 +17,7 @@ In order to keep the process open and available to any who wishes to contribute 
 **How should the documentation issue be created?**
 
 1. The title should describe the feature to be documented.  
-1. Add the global TAG needs documentation`
+1. Add the global TAG `needs documentation`
 1. Add TAGS for each language that needs documentation.    
 1. Link the PR from the source language addition.  If no PR is available include a link to the source file (including the beginning line number). eg: https://github.com/keystonejs/keystone/blob/master/docs/content/en/pages/docs/configuration.jade#L218-L237  
 1. Describe what needs to be documented or any issues that need attention.  
