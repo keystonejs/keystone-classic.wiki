@@ -6,3 +6,4 @@
 1. [[How to Add Keystone to an Already Existing Express App]]
 1. [Helpful Gist on how to create RESTful APIs](https://gist.github.com/JedWatson/9741171)
 1. [[How to Submit Documentation Translations|Documentation-Translation-Guidelines]]
+1. [User Model Examples](https://gist.github.com/morenoh149/cf880d7cda1c75547968)
