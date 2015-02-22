@@ -1,6 +1,6 @@
 ![KeystoneJS](http://keystonejs.com/images/logo.svg)
 ===================================
-Welcome to the KeystoneJS Wiki. For answers to common questions and tasks check out the [[Knowlege Base]].
+Welcome to the KeystoneJS Wiki. For answers to common questions and tasks check out the [[Knowledge Base]].
 
 ## Changes
 
