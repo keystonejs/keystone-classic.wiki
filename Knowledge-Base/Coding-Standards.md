@@ -12,12 +12,13 @@ Before submitting a PR, please ensure the current test suite passes by running `
 
 ## Coding Standards
 
-Please see the editor and jshint settings for specific details:
+Please see the editor and eslint settings for specific details:
 
 - [editor config](https://github.com/JedWatson/keystone/blob/master/.editorconfig)
-- [jshint options](https://github.com/JedWatson/keystone/blob/master/.jshintrc)
+- [eslint options](https://github.com/JedWatson/keystone/blob/master/.eslintrc)
+- [WebStorm/PHPStorm code style scheme](https://gist.github.com/creynders/fe525c7dccd607b8e339)
 
-Generally, you should follow the [AirBNB Javascript Style Guide](https://github.com/airbnb/javascript), with the following exceptions or leniencies:
+Generally, you should follow these guidelines:
 
 ### Indentation
 
