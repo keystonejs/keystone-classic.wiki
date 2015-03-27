@@ -10,7 +10,7 @@ Detailed changes for each release are kept in the [Changelog](https://github.com
 
 ## Contributing
 
-Please review the [[Coding Standards|Coding-Standards]] before opening a PR.
+Please read the [Contribution guide](https://github.com/keystonejs/keystone/blob/master/CONTRIBUTING.md) before opening a PR.
 
 ## Roadmap
 
