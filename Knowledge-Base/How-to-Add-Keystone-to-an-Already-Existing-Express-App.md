@@ -58,10 +58,18 @@ app.use('/keystone', keystone.adminApp.staticRouter);
 keystone.routes(app);
 
 // Initialize keystone's connection the database
-keystone.mongoose.connect(keystone.get('mongo'));
+mongoose.connect(keystone.get('mongo'));
 
 // Create a handler for DB connection errors
-keystone.mongoose.connect.on('error', handleDbErrorsFunc);
+mongoose.connect.on('error', handleDbErrorsFunc);
+
+// optional: add [update script capabilities](http://keystonejs.com/docs/configuration/#updates). 
+mongoose.connect.on('open', function() {
+    console.log('auto updating');
+    keystone.applyUpdates(function(err) {
+      console.log('auto update complete with ' + (err && err.message || 'no error'));
+    });
+});
 
 // Serve your static assets
 app.use(serve('./public'));
