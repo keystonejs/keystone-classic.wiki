@@ -44,14 +44,8 @@ keystone.init({
 // Let keystone know where your models are defined. Here we have it at the `/models`
 keystone.import('models');
 // Set keystone's to serve it's own public files. for instance, its logo's and stylesheets
-keystone.static(app);
-// NOTE: the above is deprecated and will be removed in `0.4.0` please use the following
+// keystone.static(app); NOTE: this method is deprecated and will be removed in `0.4.0` please use the following instead
 app.use('/keystone', keystone.adminApp.staticRouter);
-
-
-// ### NOTE
-// current keystone (0.3.8) has a change that breaks the above. This should be fixed in the next iteration. In the
-// meantime use this hack: `app.use('/keystone', require('keystone/admin/app/static'));`
 
 
 // Set keystone routes for the admin panel, located at '/keystone'
