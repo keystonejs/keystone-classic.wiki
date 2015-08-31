@@ -9,3 +9,4 @@
 1. [User Model Examples](https://gist.github.com/morenoh149/cf880d7cda1c75547968)
 1. [[Deployment Checklist]]
 1. [Caching Cloudinary photos with S3](https://gist.github.com/dboskovic/23858511bf3c1cbebdbd)
+1. [Redirect non-administrators to custom route](https://github.com/keystonejs/keystone/issues/1489)
