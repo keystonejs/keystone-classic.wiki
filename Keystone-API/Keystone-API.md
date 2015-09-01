@@ -532,3 +532,22 @@ view.on(function() {
   }
 );
 ```
+
+#### .query(key, query, options)
+> *@param* **key** _{Array}_  - Keys can be nested paths, containing objects will be created as required.
+> *@param* **query** _{Object}_  - Mongoose query
+> *@param* **options** _{Object}_  - Options
+> _@return_ **chain** - QueryCallbacks
+Queues a mongoose query for execution before the view is rendered. The results of the query are set in `locals[key]`. Keys can be nested paths, containing objects will be created as required. The third argument `then` can be a method to call after the query is completed like function(err, results, callback), or a `populatedRelated` definition (string or array).
+
+```javascript
+view.query('books', keystone.list('Book').model.find());
+```
+
+#### .render(renderFn, locals, callback)
+> *@param* **renderFn** _{Function|String}_  - Render function
+> *@param* **locals** _{Object}_  - Locals
+> *@param* **callback** _{Function}_  - Render callback
+> _@return_ **undefined**
+Executes the current queue of init and action methods in series, and then executes the render function. If renderFn is a string, it is provided to `res.render`. It is expected that *most* init stacks require processing in series, but it is safe to execute actions in parallel. If there are several init methods that should be run in parallel, queue them as an array, e.g. `view.on('init', [first, second])`.
+
