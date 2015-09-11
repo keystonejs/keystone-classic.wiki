@@ -11,3 +11,4 @@
 1. [Caching Cloudinary photos with S3](https://gist.github.com/dboskovic/23858511bf3c1cbebdbd)
 1. [Redirect non-administrators to custom route](https://github.com/keystonejs/keystone/issues/1489)
 1. [How to change the base layout for admin and site](https://github.com/keystonejs/keystone/issues/1651#event-404020759)
+1. [Integrating PostCSS and SASS to allow use of autoprefixer](https://gist.github.com/lojack/85269cce03b553ed3976)
