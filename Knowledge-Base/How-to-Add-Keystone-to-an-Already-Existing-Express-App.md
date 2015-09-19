@@ -14,7 +14,6 @@ var express = require('express'),
     cookieParse = require('cookie-parser'),
     multer = require('multer');
 
-app.use(favicon(__dirname + '/public/images/favicon.ico'));
 app.use(cookieParse());
 app.use(body.urlencoded({ extended: true }));
 app.use(body.json());
@@ -46,4 +45,6 @@ keystone.start();
 
 ## Caveats
 
-- Make sure you're using `multer@0.1.8`. The latest's multer's API changes.
+- Running an express server is not necessary. If you try running Keystone and the express server on the same port, you'll run into a few errors
+- Make sure to create folders for `updates` and `models`. You can copy the generated basic data from the Yeoman Generator
+- Make sure you're using `multer@0.1.8`. The latest's multer's API changes. If you find yourself getting a `TypeError app.use() middleware`, this is the problem
