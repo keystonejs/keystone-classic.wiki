@@ -43,3 +43,7 @@ app.get('/', function(req, res, next) {
 keystone.app = app;
 keystone.start();
 ```
+
+## Caveats
+
+- Make sure you're using `multer@0.1.8`. The latest's multer's API changes.
