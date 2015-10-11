@@ -11,10 +11,12 @@ var express = require('express'),
     serve = require('serve-static'),
     favicon = require('serve-favicon'),
     body = require('body-parser'),
-    cookieParse = require('cookie-parser'),
+    cookieParser = require('cookie-parser'),
     multer = require('multer');
 
-app.use(cookieParse());
+var cookieSecret = 'secretCookie'
+
+app.use(cookieParser(cookieSecret));
 app.use(body.urlencoded({ extended: true }));
 app.use(body.json());
 app.use(multer());
@@ -26,7 +28,8 @@ keystone.init({
   'view engine': 'ejs',
   'session': false,
   'updates': 'updates',
-  'auto update': true
+  'auto update': true,
+  'cookie secret': cookieSecret
 });
 
 // Let keystone know where your models are defined. Here we have it at the `/models`
@@ -48,3 +51,7 @@ keystone.start();
 - Running an express server is not necessary. If you try running Keystone and the express server on the same port, you'll run into a few errors
 - Make sure to create folders for `updates` and `models`. You can copy the generated basic data from the Yeoman Generator
 - Make sure you're using `multer@0.1.8`. The latest's multer's API changes. If you find yourself getting a `TypeError app.use() middleware`, this is the problem
+
+## Errors
+
+`Error: cookieParser("secret") required for signed cookies` Make sure you set a `cookie secret` inside `cookieParser`
