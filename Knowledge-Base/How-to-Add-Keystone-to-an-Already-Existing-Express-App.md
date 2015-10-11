@@ -51,6 +51,7 @@ keystone.start();
 - Running an express server is not necessary. If you try running Keystone and the express server on the same port, you'll run into a few errors
 - Make sure to create folders for `updates` and `models`. You can copy the generated basic data from the Yeoman Generator
 - Make sure you're using `multer@0.1.8`. The latest's multer's API changes. If you find yourself getting a `TypeError app.use() middleware`, this is the problem
+- Make sure you set up your environment variables. If you want to use `.env`, add `require('dotenv').load()` to your index.js
 
 ## Errors
 
