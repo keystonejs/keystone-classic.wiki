@@ -10,6 +10,46 @@
         href: { type: String, translatable: false}`
     });
 
+## How to use:
+
+There does not seem to be a way to implicitly set language on models in an opaque way, because keystone cannot determine from which request a model is accessed.
+
+1. Set language explicitly
+  - **+** Maximum backwards compatibility
+  - **-** Transparent to developers, requires documentation
+
+          router.get('some-article', function(req, res)
+          {
+            context.list('Article').model.findOne({href: 'http://some.website/some/page'}).localize(req.language).exec(function(err, article)
+            {
+              res.end(article.name);
+            });
+          }
+
+2. Wrap keystone features in "context" objects
+  - **+** Clean
+  - **+** Provides solution to other poblems as well, such as determining current user model for the request
+  - **-** Might require restructuring of internals
+  - **-** Transparent to developers, requires documentation
+
+          router.get('some-article', function(req, res)
+          {
+            var context = keystone.context(req);
+            
+            context.list('Article').model.findOne({href: 'http://some.website/some/page'}).exec(function(err, article)
+            {
+              res.end(article.name);
+            });
+            
+            // context should probably be chainable and be usable in different places
+            var listContext = keystone.list('Article').context(req);
+            var modelContext = keystone.list('Article').model.context(req);
+            // keystone should provide a global context retrieving all language fields or a fallback language by default
+            var globalContext = keystone;
+            //context can also be contructed from manually supplied parameters
+            var customContext = keystone.context({language: 'it'});
+          }
+        
 ## DB structure possibilities:
 
 1. **Put all localized fields into one main document**
@@ -71,28 +111,55 @@
   2. **store an embedded document per language with sub-fields per translatable field**
     
     - **+** quite simple
-    - **+** simple projection criterion when retrieving localised document
     - **-** bloat through many keys (field keys can be any length, but compress well)
     
-    article_links:
+      1. **language-code keys**
+
+        - **-** many projection criteria (one per translated field) if retrieving localized fields
+
+        article_links:
     
-        {
-          _id: 'fhdsjfs',
-          href: 'http://some.website/some/page',
-          l10n:
-          {
-            en:
             {
-              name: 'Great Article',
-              description: 'This is the best article I've ever read!'
-            },
-            de:
-            {
-              name: 'Toller Artikel',
-              description: 'Das ist der beste Artikel, den ich jemals gelesen habe!'
+              _id: 'fhdsjfs',
+              href: 'http://some.website/some/page',
+              l10n:
+              {
+                en:
+                {
+                  name: 'Great Article',
+                  description: 'This is the best article I've ever read!'
+                },
+                de:
+                {
+                  name: 'Toller Artikel',
+                  description: 'Das ist der beste Artikel, den ich jemals gelesen habe!'
+                }
+              }
             }
-          }
-        }
+
+      1. **array with language tag**
+
+        - **+** simple projection criterion using $elemMatch
+
+        article_links:
+    
+            {
+              _id: 'fhdsjfs',
+              href: 'http://some.website/some/page',
+              l10n:
+              [
+                {
+                  language: 'en',
+                  name: 'Great Article',
+                  description: 'This is the best article I've ever read!'
+                },
+                {
+                  language: 'de',
+                  name: 'Toller Artikel',
+                  description: 'Das ist der beste Artikel, den ich jemals gelesen habe!'
+                }
+              ]
+            }
     
     
 2. **Put localized fields into one or more extra collections**
