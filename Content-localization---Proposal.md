@@ -1,7 +1,9 @@
 ## How to configure:
 
     var Article = new keystone.List('Article', {
-    	autokey: { from: 'name', path: 'key', unique: true }
+    	autokey: { from: 'name', path: 'key', unique: true },
+        translation: true //to use built-in service
+        translation: require('custom-translation-service') //to inject a different service
     });
 
     Article.add({`
