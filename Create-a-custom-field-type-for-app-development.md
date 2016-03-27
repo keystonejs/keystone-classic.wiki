@@ -119,7 +119,7 @@ keystone.list('Post')
 			return;
 		}
                
-                // if you use user tracking in your db we need to have user on the req 
+        // if you use user tracking in your db we need to have user on the req 
 		// object or add the user to our submitted fields as _req_user: userObject
 		var req = {
 			user: { 
