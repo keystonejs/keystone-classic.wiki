@@ -118,7 +118,14 @@ keystone.list('Post')
 			console.log('No doc');
 			return;
 		}
-		doc.getUpdateHandler({ user: { _id: "568b7ad68d07a2df048aba34" } })
+                // if you use user tracking in your db we need to have user on the req 
+		// object or add the user to our submitted fields as _req_user: userObject
+		var req = {
+			user: { 
+				_id: "568b7ad68d07a2df048aba34" 
+			}
+		}
+		doc.getUpdateHandler(req)
 			.process(
 				{ creditCard: '4111111111111111', number:46},
 				{ flashErrors: false, logErrors: true },
