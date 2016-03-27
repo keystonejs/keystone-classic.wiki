@@ -29,7 +29,10 @@ function creditcard(list, path, options) {
 util.inherits(creditcard, keystone.Field);    
 
 /* override or add methods */
-creditcard.prototype.inputIsValid = function(data, required, item) {
+
+// validate the input for correct card number
+// for 0.3.x you can use function(data, required, item)
+creditcard.prototype.validateInput = function(data) {
 	console.log('validate credit card');
 	var value = this.getValueFromData(data);
 	if (value === undefined) {
