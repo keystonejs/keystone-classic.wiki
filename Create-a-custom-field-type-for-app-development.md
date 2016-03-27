@@ -73,8 +73,6 @@ keystone.init({
 	'port': 4000,
 	'auth': true,
 	'user model': 'User',
-	'allowed ip ranges': '192.168.0.0/16,::ffff:0/64',
-	'trust proxy': true,
 	'cookie secret': '`l(tz:tNeX4=U.BHtJUzpDD@>swfti,K!;)eCkfLJBBlx9-{Me^mOe,2xlr#])Cd'
 });
 
