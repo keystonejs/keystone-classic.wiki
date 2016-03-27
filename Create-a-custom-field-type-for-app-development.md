@@ -9,7 +9,7 @@ install credit-card
 
 ### Create the custom type
 creditcardType.js
-```
+```javascript
 var keystone = require('keystone');
 var util = require('util');
 var CC = require('credit-card');
@@ -49,7 +49,7 @@ module.exports = creditcard;
 ```
 
 ### Add the new Type to the `keystone.Field.Types` object in your start file
-```
+```javascript
 // Require keystone
 var keystone = require('keystone');
 
@@ -83,7 +83,7 @@ keystone.start();
 
 ### Add your model
 Note we add our custom Field Type as `hidden: true` in the Admin UI.  Custom types do not currently translate to the Admin UI.
-```
+```javascript
 var keystone = require('keystone');
 var Types = keystone.Field.Types;
 
@@ -106,8 +106,7 @@ Post.register();
 
 ### Use the new field type in your app
 In order to take advantage of your new methods we must use `getUpdateHandler`
-```
-
+```javascript
 var keystone = require('keystone');
 
 keystone.list('Post')
@@ -133,7 +132,7 @@ keystone.list('Post')
 ```
 
 ### Any errors will return like so
-```
+```javascript
 { 
     message: 'Validation failed',
     name: 'ValidationError',
