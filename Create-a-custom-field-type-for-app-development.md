@@ -51,6 +51,29 @@ creditcard.prototype.validateInput = function(data) {
 module.exports = creditcard;
 ```
 
+### Add your model
+Note we add our custom Field Type as `hidden: true`.  Custom types do not currently translate to the Admin UI.
+```javascript
+var keystone = require('keystone');
+var Types = keystone.Field.Types;
+
+var Post = new keystone.List('Post', {
+	map: { name: 'title' },
+	autokey: { path: 'slug', from: 'title', unique: true },
+	sortable: 'unshift',
+	perPage: 5,
+	track: true,
+	autocreate: true
+});
+
+Post.add({
+    title: { type: Types.Text, required: true, initial: true, default: 'Title' },
+    creditCard: { type: Types.CreditCard, label: 'Credit Card', hidden: true },
+});
+
+Post.register();
+```
+
 ### Add the new Type to the `keystone.Field.Types` object in your start file
 ```javascript
 // Require keystone
@@ -80,29 +103,6 @@ keystone.init({
 keystone.import('models');
 
 keystone.start();
-```
-
-### Add your model
-Note we add our custom Field Type as `hidden: true` in the Admin UI.  Custom types do not currently translate to the Admin UI.
-```javascript
-var keystone = require('keystone');
-var Types = keystone.Field.Types;
-
-var Post = new keystone.List('Post', {
-	map: { name: 'title' },
-	autokey: { path: 'slug', from: 'title', unique: true },
-	sortable: 'unshift',
-	perPage: 5,
-	track: true,
-	autocreate: true
-});
-
-Post.add({
-    title: { type: Types.Text, required: true, initial: true, default: 'Title' },
-    creditCard: { type: Types.CreditCard, label: 'Credit Card', hidden: true },
-});
-
-Post.register();
 ```
 
 ### Use the new field type in your app
