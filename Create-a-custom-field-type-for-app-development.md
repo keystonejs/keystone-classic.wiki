@@ -128,7 +128,7 @@ keystone.list('Post')
 		}
 		doc.getUpdateHandler(req)
 			.process(
-				{ creditCard: '4111111111111111', number:46},
+				{ creditCard: '4111111111111111'},
 				{ flashErrors: false, logErrors: true },
 				function (err) {
 					if (err) {
