@@ -164,14 +164,38 @@ There does not seem to be a way to implicitly set language on models in an opaqu
             }
     
     
-2. **Put localized fields into one or more extra collections**
+2. **Store different documents for each language (inside one or more extra collections)**
 
   - **+** no growing documents
   - **-** additional overhead through referencing (when indexing on anything but the main _id)
   - **?** impact on indexing
   - **?** harder to implement
   
-  1. **one collection for translations containing one document per language and main document**
+  1. **one collection for translations and shared fields, indexed by group id**
+
+    article_links:
+
+        {
+          group_id: 'fhdsjfs',
+          language: '',
+          href: 'http://some.website/some/page'
+        }
+
+        {
+          group_id: 'fhdsjfs',
+          language: 'en',
+          name: 'Great Article',
+          description: 'This is the best article I've ever read!'
+        }
+    
+        {
+          group_id: 'fhdsjfs',
+          language: 'de',
+          name: 'Toller Artikel',
+          description: 'Das ist der beste Artikel, den ich jemals gelesen habe!'
+        }
+
+  2. **one collection for translations containing one document per language and main document**
     
     article_links:
       
@@ -196,7 +220,7 @@ There does not seem to be a way to implicitly set language on models in an opaqu
           description: 'Das ist der beste Artikel, den ich jemals gelesen habe!'
         }
 
-  2. **one collection per language containing one document per main document**
+  3. **one collection per language containing one document per main document**
   
     - **-** many collections
   
