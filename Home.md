@@ -14,8 +14,6 @@ Please read the [Contribution guide](https://github.com/keystonejs/keystone/blob
 
 ## Roadmap
 
-See the [[Roadmap page|Roadmap]] for more details.
-
 ### 0.3.x
 * Migrate to Express 4
 * Rebuild Admin UI in React
