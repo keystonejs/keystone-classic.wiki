@@ -4,8 +4,6 @@ Welcome to the KeystoneJS Wiki. For answers to common questions and tasks check 
 
 ## Changes
 
-There are several changes you should be aware of when migrating from `0.2.x` to `0.3.x` - review the [[Migration guide|0.2.x-to-0.3.x-Changes]] for details.
-
 Detailed changes for each release are kept in the [Changelog](https://github.com/keystonejs/keystone/blob/master/HISTORY.md)
 
 ## Roadmap
