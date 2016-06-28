@@ -421,7 +421,7 @@ Adds one or more redirections (urls that are redirected when no matching routes 
 keystone.redirect('/old-route', 'new-route');
 
 keystone.redirect({
-    'old-route': 'new-route'
+    '/old-route': 'new-route'
 });
 ```
 ___
