@@ -11,10 +11,10 @@ Detailed changes for each release are kept in the [Changelog](https://github.com
 ### 0.4.x
 * Rewrite the adminUI in react
 * Improve unit testing in project
+* Add Storage Backend (Support for various file system backends)
 
 ### Subsequent releases
 * Add Content Management System functionality
-* Add Storage Backend (Support for various file system backends)
 * Add support for Nested Schemas
 * Create a Plug-in architecture
 
