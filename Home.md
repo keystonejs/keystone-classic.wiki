@@ -4,18 +4,20 @@ Welcome to the KeystoneJS Wiki. For answers to common questions and tasks check 
 
 ## Changes
 
+See [[0.3.x-to-0.4.x-Changes]] for the upgrade guide if you're using the new version.
+
 Detailed changes for each release are kept in the [Changelog](https://github.com/keystonejs/keystone/blob/master/HISTORY.md)
 
 ## Roadmap
 
 ### 0.4.x
-* Rewrite the adminUI in react
-* Improve unit testing in project
-* Add Storage Backend (Support for various file system backends)
+* Rewrite the Admin UI in React.js
+* Improve testing
+* Add support for Nested Schemas
+* Replace file-handling Field Types with new Storage API and generic `File` Field Type
 
 ### Subsequent releases
 * Add Content Management System functionality
-* Add support for Nested Schemas
 * Create a Plug-in architecture
 
 ### Community Focus
