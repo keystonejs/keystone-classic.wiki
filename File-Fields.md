@@ -127,7 +127,7 @@ You would now do the following:
 
 ```js
 var s3Storage = new keystone.Storage({
-  adapter: require('keystone-storage-adapter-s3),
+  adapter: require('keystone-storage-adapter-s3'),
   s3: {
     path: 'uploads',
     headers: {
