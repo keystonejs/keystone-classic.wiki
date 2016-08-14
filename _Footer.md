@@ -1,1 +1,1 @@
-[[Home]] *|* Copyright &copy; 2015 Jed Watson
+[[Home]] *|* Copyright &copy; 2016 Jed Watson
