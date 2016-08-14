@@ -1,1 +1,1 @@
-[[Home]] *|* [[Roadmap]] *|* [[Keystone API]] *|* [[Knowledge Base]] *|* Copyright &copy; 2015 Jed Watson
+[[Home]] *|* Copyright &copy; 2015 Jed Watson
