@@ -26,7 +26,7 @@ You must call `.init()` or `.connect(mongoose)` in order to make use of the libr
     * [.start](#startevents)
     * [.static](#staticapp)
     * [.wrapHTMLError](#wraphtmlerrortitle-error)  
-* [Constructors](#contructor-reference)
+* [Constructors](#constructor-reference)
     * [Email](#email)
     * [List](#list)
     * [Views](#view)
