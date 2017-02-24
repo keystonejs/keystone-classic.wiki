@@ -13,3 +13,4 @@ In this page you'll find projects related to, which use, used by or used in conj
 
 * [KeystoneJS + AngularJS Skeleton](https://github.com/dvdcastro/keystonejs-ng-skeleton)
 * [Keystone Social Login](https://github.com/JohnnyEstilles/keystone-social-login)
+* [KeystoneJS with React Engine as view engine](https://github.com/laurenskling/keystone-with-react-engine)
