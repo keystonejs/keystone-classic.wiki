@@ -82,7 +82,7 @@ MyList.add({
 You would now do the following:
 
 ```js
-var localStorage = new keystone.Storage({
+var myStorage = new keystone.Storage({
   adapter: keystone.Storage.Adapters.FS,
   fs: {
     path: 'data/files',
