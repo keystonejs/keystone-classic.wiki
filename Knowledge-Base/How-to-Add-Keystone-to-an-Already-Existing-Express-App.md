@@ -14,6 +14,8 @@ var express = require('express'),
     cookieParser = require('cookie-parser'),
     multer = require('multer');
 
+var cookieSecret = 'secretCookie';
+
 app.use(cookieParser(cookieSecret));
 app.use(body.urlencoded({ extended: true }));
 app.use(body.json());
@@ -27,7 +29,7 @@ keystone.init({
   'auth': true,
   'user model': 'User',
   'auto update': true,
-  'cookie secret': 'secretCookie',
+  'cookie secret': cookieSecret,
 });
 
 // Let keystone know where your models are defined. Here we have it at the `/models`
