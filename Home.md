@@ -4,13 +4,13 @@ Welcome to the KeystoneJS Wiki. For answers to common questions and tasks check 
 
 ## Changes
 
-See [[0.3.x-to-0.4.x-Changes]] for the upgrade guide if you're using the new version.
+See [v3.x to v4.0 Upgrade Guide](https://github.com/keystonejs/keystone/blob/master/docs/guides/v0.3-to-v4.0-Upgrade-Guide.md) if you're using the new version.
 
 Detailed changes for each release are kept in the [Changelog](https://github.com/keystonejs/keystone/blob/master/HISTORY.md)
 
 ## Roadmap
 
-### 0.4.x
+### 4.0.x
 * Rewrite the Admin UI in React.js
 * Improve testing
 * Add support for Nested Schemas
