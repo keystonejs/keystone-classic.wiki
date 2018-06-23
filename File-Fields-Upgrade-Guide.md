@@ -1,6 +1,6 @@
 > **NOTE** this guide and the documentation linked to below are WIP, if this change affects you please help us review and improve them!
 
-As of Keystone v0.4, the following field types have been replaced by the new `File` type:
+As of Keystone v4, the following field types have been replaced by the new `File` type:
 
 - `AzureFile`
 - `LocalFile`
@@ -67,7 +67,7 @@ You now need to specify **only** the field path, without the `_upload` suffix. F
 
 ### Example
 
-To update the following schema for 0.4:
+To update the following schema for Keystone v4:
 
 ```js
 MyList.add({
@@ -109,7 +109,7 @@ The 'headers' option now only supports an object in the format `{ 'header': 'val
 
 ### Example
 
-To update the following schema for 0.4:
+To update the following schema for Keystone v4:
 
 ```js
 MyList.add({
