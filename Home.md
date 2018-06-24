@@ -13,12 +13,12 @@ Detailed changes for each release are kept in the [Changelog](https://github.com
 ### 4.0.x
 * Rewrite the Admin UI in React.js
 * Improve testing
-* Add support for Nested Schemas
 * Replace file-handling Field Types with new Storage API and generic `File` Field Type
 
 ### Subsequent releases
 * Add Content Management System functionality
 * Create a Plug-in architecture
+* Add support for Nested Schemas
 
 ### Community Focus
 * Add Guides to the Website
