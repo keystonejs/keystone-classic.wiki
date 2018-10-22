@@ -42,7 +42,8 @@ app.use(serve('./public'));
 app.get('/', function(req, res, next) {
   res.send('hello world');
 });
-keystone.app = app;
+
+keystone.set('routes', app);
 keystone.start();
 ```
 
