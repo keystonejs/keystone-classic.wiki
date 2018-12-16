@@ -14,3 +14,4 @@ In this page you'll find projects related to, which use, used by or used in conj
 * [KeystoneJS + AngularJS Skeleton](https://github.com/dvdcastro/keystonejs-ng-skeleton)
 * [Keystone Social Login](https://github.com/JohnnyEstilles/keystone-social-login)
 * [KeystoneJS with React Engine as view engine](https://github.com/laurenskling/keystone-with-react-engine)
+* [How To Setup A CMS With KeystoneJS](https://www.zauberware.com/en/articles/2018/how-to-setup-a-headless-cms-with-keystonejs-1/)
